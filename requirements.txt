@@ -1,0 +1,9 @@
+flask
+flask-cors
+pandas
+numpy
+prophet
+joblib
+scikit-learn
+gunicorn
+openpyxl
